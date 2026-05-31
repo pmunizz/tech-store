@@ -1,6 +1,6 @@
 # 🚀 Tech Store 
 
-Landing page responsiva para uma loja de tecnologia com apresentação de produtos em formato de carrossel animado.
+Landing page fictícia responsiva para uma loja de tecnologia com apresentação de produtos em formato de carrossel animado.
 
 ## 📸 Preview
 
