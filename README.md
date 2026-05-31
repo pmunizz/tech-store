@@ -7,8 +7,6 @@ Landing page responsiva para uma loja de tecnologia com apresentação de produt
 Adicione aqui um print da aplicação:
 
 ```md
-![Preview](./<img width="1920" height="952" alt="tech-store" src="https://github.com/user-attachments/assets/a1dcca88-39c7-420c-b47f-4c815e3124b8" />
-)
 ```
 
 ## ✨ Funcionalidades
