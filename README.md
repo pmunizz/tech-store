@@ -4,7 +4,11 @@ Landing page responsiva para uma loja de tecnologia com apresentação de produt
 
 ## 📸 Preview
 
-![Tech Store Preview](https://github.com/user-attachments/assets/440cac58-bd29-4970-ae66-fce6407ab19a)
+<img src="https://github.com/user-attachments/assets/440cac58-bd29-4970-ae66-fce6407ab19a" width="100%"/>
+
+<img src="https://github.com/user-attachments/assets/258777d1-89e1-4189-89f4-72963e16675e" width="100%"/>
+
+<img src="https://github.com/user-attachments/assets/99d94769-b3d1-4943-a2c2-899bc7963d71" width="100%"/>
 
 ## ✨ Funcionalidades
 
